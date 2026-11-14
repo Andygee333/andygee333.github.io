@@ -1,2 +1,1 @@
-# app-ads.txt for Claymore Ventures
-# The AdMob publisher line is added here once the AdMob account is set up.
+google.com, pub-2919703108384815, DIRECT, f08c47fec0942fa0
